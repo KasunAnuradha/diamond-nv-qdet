@@ -1,0 +1,6 @@
+tmp/
+*.save/
+*.wfc*
+*.mix*
+west.*.save/
+slurm-*.out
